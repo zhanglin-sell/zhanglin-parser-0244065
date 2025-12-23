@@ -1,0 +1,6 @@
+# 排除tmpfile文件
+tmpfile
+
+# 排除编译文件
+*.o
+my_parser
